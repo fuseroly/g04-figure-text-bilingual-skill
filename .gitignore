@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local tooling
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Secrets and credentials (never commit)
+.secrets/
+secrets/
+credentials*
+token*
+*.pem
+*.key
+*.p12
+*.pfx
+.playground/
+.vault/
+
+# Runtime artifacts and generated evidence
+output/
+outputs/
+work/
+verification/
+logs/
+*.log
+*.tmp
+*.bak
+*.zip
+playground-arm.zip
+submission-arm*.zip
+
+# Generated binary images/office files (runtime outputs stay outside package)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
